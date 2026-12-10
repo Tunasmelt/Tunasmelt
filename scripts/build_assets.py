@@ -46,13 +46,14 @@ HEADER = dict(
 
 ABOUT = dict(
     body=("I build systems that do work on their own, then obsess over the engineering "
-          "underneath them: retrieval quality, agent orchestration, evaluation, "
-          "observability and failure modes."),
+          "underneath them: retrieval quality, knowledge bases and GraphRAG, agent "
+          "orchestration, evaluation, observability and failure modes."),
     quote="I care less about making an agent look intelligent than making it behave predictably.",
-    specs=[("ROLE", "Backend & Agentic AI"), ("LANGUAGES", "TypeScript · Python"),
+    specs=[("ROLE", "Backend & Agentic AI"), ("LANGUAGES", "TypeScript · Python · Rust"),
            ("BACKEND", "FastAPI · Next.js"), ("DATA", "Postgres · Supabase"),
-           ("VECTORS", "pgvector · hybrid RRF"), ("ML", "PyTorch"),
-           ("MOBILE", "Flutter · Expo"), ("PROTOCOLS", "MCP · SSE")],
+           ("KNOWLEDGE", "KBs · GraphRAG · Ontologies"), ("VECTORS", "pgvector · hybrid RRF"),
+           ("GOOGLE AI", "Vertex AI · Genkit"), ("FIREBASE", "Firebase AI Logic"),
+           ("ML", "PyTorch"), ("MOBILE", "Flutter · Expo"), ("PROTOCOLS", "MCP · SSE")],
 )
 
 # kind: featured | public | private

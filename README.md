@@ -10,7 +10,7 @@
 
 <img src="assets/s01.svg" alt="01 — Whoami" width="100%"/>
 
-<img src="assets/about.svg" alt="I build systems that do work on their own, then obsess over the engineering underneath them: retrieval quality, agent orchestration, evaluation, observability and failure modes." width="100%"/>
+<img src="assets/about.svg" alt="I build systems that do work on their own, then obsess over the engineering underneath them: retrieval quality, knowledge bases and GraphRAG, agent orchestration, evaluation, observability and failure modes." width="100%"/>
 
 <img src="assets/s02.svg" alt="02 — System Map" width="100%"/>
 
