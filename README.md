@@ -57,10 +57,10 @@
 <!-- recent:start -->
 <a href="https://github.com/Tunasmelt/Personal-Knowledge-Domain"><img src="assets/recent-1.svg" alt="Personal-Knowledge-Domain: —" width="100%"/></a>
 <a href="https://github.com/Tunasmelt/Noir---Horror-Hotel"><img src="assets/recent-2.svg" alt="Noir---Horror-Hotel: —" width="100%"/></a>
-<a href="https://github.com/Tunasmelt/Manifest-v2"><img src="assets/recent-3.svg" alt="Manifest-v2: —" width="100%"/></a>
-<a href="https://github.com/Tunasmelt/Solo-harness"><img src="assets/recent-4.svg" alt="Solo-harness: —" width="100%"/></a>
-<a href="https://github.com/Tunasmelt/Decision-Driver"><img src="assets/recent-5.svg" alt="Decision-Driver: —" width="100%"/></a>
-<a href="https://github.com/Tunasmelt/Unstale"><img src="assets/recent-6.svg" alt="Unstale: —" width="100%"/></a>
+<a href="https://github.com/Tunasmelt/Docify"><img src="assets/recent-3.svg" alt="Docify: Docify is a multi-tenant document Q&amp;A app" width="100%"/></a>
+<a href="https://github.com/Tunasmelt/Forklift-Labs"><img src="assets/recent-4.svg" alt="Forklift-Labs: Professional Freelancing Work Showcase and Website" width="100%"/></a>
+<a href="https://github.com/Tunasmelt/Manifest-v2"><img src="assets/recent-5.svg" alt="Manifest-v2: —" width="100%"/></a>
+<a href="https://github.com/Tunasmelt/Solo-harness"><img src="assets/recent-6.svg" alt="Solo-harness: —" width="100%"/></a>
 <!-- recent:end -->
 
 <img src="assets/s06.svg" alt="06 — Telemetry" width="100%"/>
