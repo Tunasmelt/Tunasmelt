@@ -55,9 +55,9 @@
 <sub><samp>AUTO-UPDATED DAILY FROM MY MOST RECENTLY PUSHED PUBLIC REPOS</samp></sub>
 
 <!-- recent:start -->
-<a href="https://github.com/Tunasmelt/Midnight-Horizon"><img src="assets/recent-1.svg" alt="Midnight-Horizon: —" width="100%"/></a>
-<a href="https://github.com/Tunasmelt/Personal-Knowledge-Domain"><img src="assets/recent-2.svg" alt="Personal-Knowledge-Domain: —" width="100%"/></a>
-<a href="https://github.com/Tunasmelt/Decision-Driver"><img src="assets/recent-3.svg" alt="Decision-Driver: —" width="100%"/></a>
+<a href="https://github.com/Tunasmelt/Personal-Knowledge-Domain"><img src="assets/recent-1.svg" alt="Personal-Knowledge-Domain: —" width="100%"/></a>
+<a href="https://github.com/Tunasmelt/Decision-Driver"><img src="assets/recent-2.svg" alt="Decision-Driver: —" width="100%"/></a>
+<a href="https://github.com/Tunasmelt/Midnight-Horizon"><img src="assets/recent-3.svg" alt="Midnight-Horizon: —" width="100%"/></a>
 <a href="https://github.com/Tunasmelt/Cachify"><img src="assets/recent-4.svg" alt="Cachify: Prompt cache gateway: explains why LLM provider prompt caching missed (byte-exact segment hashing, lineage, first-divergence diff) and, soon, serves safe semantic cache hits" width="100%"/></a>
 <a href="https://github.com/Tunasmelt/Noir-Transit"><img src="assets/recent-5.svg" alt="Noir-Transit: First-person psychological horror/mystery, browser-based, no install" width="100%"/></a>
 <a href="https://github.com/Tunasmelt/Noir-Horror-Hotel"><img src="assets/recent-6.svg" alt="Noir-Horror-Hotel: —" width="100%"/></a>
